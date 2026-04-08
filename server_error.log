@@ -1,0 +1,47 @@
+﻿[dotenv@17.3.1] injecting env (3) from .env -- tip: ≡ƒ¢í∩╕Å auth for agents: https://vestauth.com
+node : 
+C:\Users\dhurka\OneDrive\Desktop\Student I
+nformation\backend\controllers\adminContro
+ller.js:249
+At line:1 char:1
++ node server.js 2>&1 | out-file 
+-encoding utf8 server_error.log
++ ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : 
+NotSpecified:     
+(C:\Users\dhurka...ntroller.js:249:Str    
+ing) [], RemoteException
+    + FullyQualifiedErrorId : 
+NativeCommand    Error
+ 
+  deleteCourse,
+  ^
+
+ReferenceError: deleteCourse is not 
+defined
+    at Object.<anonymous> 
+(C:\Users\dhurka\OneDrive\Desktop\Student 
+Information\backend\controllers\adminContr
+oller.js:249:3)
+    at Module._compile 
+(node:internal/modules/cjs/loader:1812:14)
+    at Object..js 
+(node:internal/modules/cjs/loader:1943:10)
+    at Module.load 
+(node:internal/modules/cjs/loader:1533:32)
+    at Module._load 
+(node:internal/modules/cjs/loader:1335:12)
+    at wrapModuleLoad 
+(node:internal/modules/cjs/loader:255:19)
+    at Module.require 
+(node:internal/modules/cjs/loader:1556:12)
+    at require 
+(node:internal/modules/helpers:152:16)
+    at Object.<anonymous> 
+(C:\Users\dhurka\OneDrive\Desktop\Student 
+Information\backend\routes\adminRoutes.js:
+17:5)
+    at Module._compile 
+(node:internal/modules/cjs/loader:1812:14)
+
+Node.js v24.14.0
